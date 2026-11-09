@@ -18,11 +18,11 @@ alias gitroot="cd (jj root)"
 alias pip='uv pip'
 abbr --add activate 'source .venv/bin/activate.fish'
 
-alias repos="cd ~/Repositories; ls -d * | cdfzf"
+alias repos="cd ~/Repositories; printf '%s\n' * | cdfzf"
 alias r=repos
-alias projects="cd ~/Projects; ls -d * | cdfzf"
+alias projects="cd ~/Projects; printf '%s\n' * | cdfzf"
 alias p=projects
-alias config="cd ~/.config/; ls -d * | cdfzf"
+alias config="cd ~/.config/; printf '%s\n' * | cdfzf"
 
 ## Aliases
 # Filesystem and stuff
