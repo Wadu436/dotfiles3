@@ -15,7 +15,8 @@ alias y yoink
 
 function claude --wraps=claude --description 'Run Claude Code with 1Password-resolved env'
     ensure_env
-    command claude $argv
+    # Utility QoS, inherited by every process Claude starts, yields the CPU to interactive apps.
+    taskpolicy -c utility (command -s claude) $argv
 end
 
 function codex --wraps=codex --description 'Run Codex with 1Password-resolved env'
